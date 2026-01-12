@@ -1,0 +1,7 @@
+2026-01-13_00:42-INFO-laptop_health_checker.py-76-root-Msg:Program execution started
+2026-01-13_00:42-INFO-laptop_health_checker.py-80-root-Msg:system : {'os': 'Windows', 'os_version': '10.0.26200', 'architecture': 'AMD64', 'boot_time': '2026-01-10 23:53:56'}
+2026-01-13_00:42-INFO-laptop_health_checker.py-80-root-Msg:cpu : {'cores': 12, 'usage_percent': 5.0, 'frequency': 2630.0}
+2026-01-13_00:42-INFO-laptop_health_checker.py-80-root-Msg:ram : {'total_gb': 7.89, 'used_percent': 86.4}
+2026-01-13_00:42-INFO-laptop_health_checker.py-80-root-Msg:disk : {'total_gb': 49.39, 'used_percent': 64.08}
+2026-01-13_00:42-INFO-laptop_health_checker.py-80-root-Msg:battery : {'percent': 100, 'plugged_in': True}
+2026-01-13_00:42-INFO-laptop_health_checker.py-80-root-Msg:network : {'bytes_sent_mb': 48.1, 'bytes_received_mb': 2076.74}
