@@ -20,3 +20,8 @@ match platform.system():
 os.makedirs(pwd + f"/{CONFIG}", exist_ok=True)
 os.makedirs(pwd + f"/{LOGS}", exist_ok=True)
 os.makedirs(pwd + f"/{LOGGER}", exist_ok=True)
+os.makedirs(pwd + f"/{LOGS}/{MAIN}", exist_ok=True)
+os.makedirs(pwd + f"/{LOGS}/{PROCESSOR}", exist_ok=True)
+os.makedirs(pwd + f"/{LOGS}/{RETAIL}", exist_ok=True)
+os.makedirs(pwd + f"/{LOGS}/{ROOT}", exist_ok=True)
+os.makedirs(pwd + f"/{LOGS}/{DEFAULT}", exist_ok=True)

@@ -1,7 +1,52 @@
-2026-01-12_23:52-INFO-main.py-21-main-Msg:Folder - .git
-2026-01-12_23:52-INFO-main.py-21-main-Msg:Folder - config
-2026-01-12_23:52-INFO-main.py-19-main-Msg:File : configure.py
-2026-01-12_23:52-INFO-main.py-21-main-Msg:Folder - logger
-2026-01-12_23:52-INFO-main.py-21-main-Msg:Folder - logs
-2026-01-12_23:52-INFO-main.py-19-main-Msg:File : main.py
-2026-01-12_23:52-INFO-main.py-19-main-Msg:File : README.md
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - .git
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - config
+2026-01-13_00:29-INFO-main.py-38-main-Msg:File : configure.py
+2026-01-13_00:29-INFO-main.py-38-main-Msg:File : constants.py
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - default
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - logger
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - logs
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - main
+2026-01-13_00:29-INFO-main.py-38-main-Msg:File : main.py
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - processor
+2026-01-13_00:29-INFO-main.py-38-main-Msg:File : README.md
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - retail
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - root
+2026-01-13_00:29-INFO-main.py-40-main-Msg:Folder - __pycache__
+2026-01-13_00:29-WARNING-init_logger.py-67-main-Msg:Logger initialization invoked multiple times, ignoring...
+2026-01-13_00:29-CRITICAL-main.py-118-main-Msg:monitor_processes() missing 1 required positional argument: 'param_1'
+2026-01-13_00:29-CRITICAL-main.py-119-main-Msg:Traceback (most recent call last):
+  File "D:\Projects\Log Framework\Unified-Python-Logging-Framework\main.py", line 116, in <module>
+    monitor_processes()
+TypeError: monitor_processes() missing 1 required positional argument: 'param_1'
+
+2026-01-13_00:29-WARNING-init_logger.py-67-main-Msg:Logger initialization invoked multiple times, ignoring...
+2026-01-13_00:29-INFO-main.py-124-main-Msg:system : {'os': 'Windows', 'os_version': '10.0.26200', 'architecture': 'AMD64', 'boot_time': '2026-01-10 23:53:56'}
+2026-01-13_00:29-INFO-main.py-124-main-Msg:cpu : {'cores': 12, 'usage_percent': 6.3, 'frequency': 2630.0}
+2026-01-13_00:29-INFO-main.py-124-main-Msg:ram : {'total_gb': 7.89, 'used_percent': 85.8}
+2026-01-13_00:29-INFO-main.py-124-main-Msg:disk : {'total_gb': 49.39, 'used_percent': 64.08}
+2026-01-13_00:29-INFO-main.py-124-main-Msg:battery : {'percent': 100, 'plugged_in': True}
+2026-01-13_00:29-INFO-main.py-124-main-Msg:network : {'bytes_sent_mb': 46.97, 'bytes_received_mb': 2075.34}
+2026-01-13_00:34-INFO-main.py-40-main-Msg:Folder - .git
+2026-01-13_00:34-INFO-main.py-40-main-Msg:Folder - config
+2026-01-13_00:34-INFO-main.py-38-main-Msg:File : configure.py
+2026-01-13_00:34-INFO-main.py-38-main-Msg:File : constants.py
+2026-01-13_00:34-INFO-main.py-40-main-Msg:Folder - logger
+2026-01-13_00:34-INFO-main.py-40-main-Msg:Folder - logs
+2026-01-13_00:34-INFO-main.py-40-main-Msg:Folder - main
+2026-01-13_00:34-INFO-main.py-38-main-Msg:File : main.py
+2026-01-13_00:34-INFO-main.py-38-main-Msg:File : README.md
+2026-01-13_00:34-INFO-main.py-40-main-Msg:Folder - __pycache__
+2026-01-13_00:34-WARNING-init_logger.py-67-main-Msg:Logger initialization invoked multiple times, ignoring...
+2026-01-13_00:34-CRITICAL-main.py-118-main-Msg:monitor_processes() missing 1 required positional argument: 'param_1'
+2026-01-13_00:34-CRITICAL-main.py-119-main-Msg:Traceback (most recent call last):
+  File "D:\Projects\Log Framework\Unified-Python-Logging-Framework\main.py", line 116, in <module>
+    monitor_processes()
+TypeError: monitor_processes() missing 1 required positional argument: 'param_1'
+
+2026-01-13_00:34-WARNING-init_logger.py-67-main-Msg:Logger initialization invoked multiple times, ignoring...
+2026-01-13_00:34-INFO-main.py-124-main-Msg:system : {'os': 'Windows', 'os_version': '10.0.26200', 'architecture': 'AMD64', 'boot_time': '2026-01-10 23:53:56'}
+2026-01-13_00:34-INFO-main.py-124-main-Msg:cpu : {'cores': 12, 'usage_percent': 2.5, 'frequency': 2630.0}
+2026-01-13_00:34-INFO-main.py-124-main-Msg:ram : {'total_gb': 7.89, 'used_percent': 86.9}
+2026-01-13_00:34-INFO-main.py-124-main-Msg:disk : {'total_gb': 49.39, 'used_percent': 64.08}
+2026-01-13_00:34-INFO-main.py-124-main-Msg:battery : {'percent': 100, 'plugged_in': True}
+2026-01-13_00:34-INFO-main.py-124-main-Msg:network : {'bytes_sent_mb': 47.38, 'bytes_received_mb': 2075.98}

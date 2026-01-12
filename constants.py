@@ -3,3 +3,8 @@
 LOGS = "logs"
 LOGGER = "logger"
 CONFIG = "config"
+MAIN = "main"
+ROOT = "root"
+DEFAULT = "default"
+PROCESSOR = "processor"
+RETAIL = "retail"

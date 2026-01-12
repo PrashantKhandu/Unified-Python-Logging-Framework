@@ -9,6 +9,21 @@ g_logger_name = None
 
 
 def get_logger(logger_name=None):
+    """
+    Docstring for get_logger
+    
+    param-
+        logger_name
+    Description-
+        This is main logger initializer.
+        This will create logger instance with DEBUG, INFO, WARNING, ERROR, CRITICAL level logs.
+        This will add the logs in the path /logs/logger_name/logger_name.log
+        It uses the configurations from the config folder.
+    Format-
+        logger.level(message)
+    For example-
+        logger.INFO("This is a test sentence")
+    """
     pwd = os.getcwd()
     if logger_name:
         os.makedirs(os.path.join(pwd , "logs", logger_name),exist_ok=True)
